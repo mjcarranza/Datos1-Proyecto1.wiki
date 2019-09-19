@@ -1,1 +1,1 @@
-Diagrama:
+erg
